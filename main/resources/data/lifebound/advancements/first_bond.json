@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "lifebound:bonding_extract"
+    },
+    "title": {
+      "translate": "advancement.lifebound.first_bond.title"
+    },
+    "description": {
+      "translate": "advancement.lifebound.first_bond.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bond_with_villager": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:villager"
+        },
+        "item": {
+          "items": [
+            "lifebound:bonding_extract"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["bond_with_villager"]
+  ]
+}

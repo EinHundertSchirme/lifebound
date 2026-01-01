@@ -1,0 +1,13 @@
+{
+  "item.lifebound.bonding_extract": "Bonding Extract",
+  "item.lifebound.heartthrob": "Heartthrob",
+
+  "advancement.lifebound.mating_season.title": "Mating Season!",
+  "advancement.lifebound.mating_season.description": "Brew something questionable.",
+
+  "advancement.lifebound.first_bond.title": "Finding Love",
+  "advancement.lifebound.first_bond.description": "Form a bond with a villager.",
+
+  "advancement.lifebound.new_life.title": "Parenthood!",
+  "advancement.lifebound.new_life.description": "Conceive a child with a bonded villager."
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "lifebound:potion_of_bonding"
+    },
+    "title": {
+      "translate": "advancement.lifebound.new_life.title"
+    },
+    "description": {
+      "translate": "advancement.lifebound.new_life.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "near_baby_villager": {
+      "trigger": "minecraft:player_nearby_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:villager",
+          "nbt": "{Age:-1}"
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["near_baby_villager"]
+  ]
+}

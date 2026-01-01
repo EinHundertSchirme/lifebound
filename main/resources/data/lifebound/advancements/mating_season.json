@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": { "item": "lifebound:bonding_extract" },
+    "title": { "translate": "advancement.lifebound.mating_season.title" },
+    "description": { "translate": "advancement.lifebound.mating_season.desc" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_bonding_extract": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["lifebound:bonding_extract"] }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["has_bonding_extract"]
+  ]
+}

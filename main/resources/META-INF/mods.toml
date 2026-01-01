@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="lifebound"
+version="1.0.0"
+displayName="LifeBound"
+logoFile="logo.png"
+authors="OneHundredUmbrellas"
+credits="Thanks to my testers(ChatGpt) and my last two brain cells"
+displayURL="https://modrinth.com/mod/lifebound_mod"
+description='''
+A more immersive gameplay for players to engage with villagers.
+'''
+
+
+[[dependencies.lifebound]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+logoFile="logo.png"
+
+

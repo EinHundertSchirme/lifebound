@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "lifebound:heartthrob" },
+    { "item": "lifebound:heartthrob" },
+    { "item": "minecraft:milk_bucket" }
+  ],
+  "result": {
+    "item": "lifebound:bonding_extract",
+    "count": 1
+  }
+}
